@@ -15,6 +15,7 @@ import ph.edu.auf.japhetong.exampart2.helpers.PrefsHelper
 import ph.edu.auf.japhetong.exampart2.models.NoteModel
 import androidx.core.net.toUri
 
+//ANSWERS ARE HERE: https://tinyurl.com/muz343cc
 class MainActivity : AppCompatActivity() {
     private lateinit var binding: ActivityMainBinding
     private lateinit var adapter: NotesAdpter
